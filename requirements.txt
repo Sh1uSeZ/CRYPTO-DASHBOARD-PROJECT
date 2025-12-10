@@ -1,0 +1,8 @@
+requests
+websocket-client
+matplotlib
+tkinter
+matplotlib
+threading
+time
+datetime
