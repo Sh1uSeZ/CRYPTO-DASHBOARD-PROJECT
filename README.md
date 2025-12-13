@@ -10,6 +10,26 @@ A desktop crypto dashboard built with Python + Tkinter that streams live Binance
 - Matplotlib candlestick chart refreshed on a timer.
 - Scrollable layout with per-symbol accent colors (BTC orange, ETH blue, SOL green) on a dark theme.
 
+## Demo & Screenshots
+
+### Video Demonstration
+Watch the full demo video to see the app in action:
+
+📹 [Demo Video](Images_and_video/Demo.mp4)
+
+*Note: Click the link above to view the demonstration video showing all features of the crypto dashboard.*
+
+### Screenshots
+
+**Bitcoin (BTC) Dashboard:**
+![BTC Dashboard](Images_and_video/BTCimages.png)
+
+**Ethereum (ETH) Dashboard:**
+![ETH Dashboard](Images_and_video/ETHimages.png)
+
+**Solana (SOL) Dashboard:**
+![SOL Dashboard](Images_and_video/SOLimages.png)
+
 ## Project Structure
 - `main.py` — Application entry; builds the window, symbol toggles, scrollable content, and per-symbol panels.
 - `config.py` — Symbols, order book depth, chart interval/refresh, and accent colors.
